@@ -359,4 +359,11 @@
       (label: [worksheet], href: "https://ucsd-cse11.github.io/book/fa26/worksheets/extending-the-drive.pdf"),
       (label: [code], href: "https://cseweb.ucsd.edu/classes/fa26/cse11-002/lec17.zip"),
     )),
+
+  // Week 10
+  (date: d(11, 30),  kind: "lecture", n: 18, who: "Ben", title: [Classes, for the Record], href:none,
+    extras: (
+      (label: [slides], href: "https://cseweb.ucsd.edu/classes/fa26/cse11-002/lec18.pdf"),
+    )
+  ),
 )
