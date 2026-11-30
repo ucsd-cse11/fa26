@@ -335,6 +335,7 @@
   (date: d(12, 1),  kind: "due", href: "https://ucsd-cse11.github.io/book/fa26/more-patterns/early-return.html", title: [Ch16], time: "9:30am"),
   (date: d(12, 4),  kind: "due", href: "https://ucsd-cse11.github.io/book/fa26/review/values-records-methods.html", title: [Review], time: "11:59pm"),
   (date: d(11, 13), kind: "due", time: "11:59pm", title: [PA2Re], href: "https://us.prairielearn.com/pl/course_instance/232999/assessments"),
+  (date: d(12, 4), kind: "due", time: "11:59pm", title: [PA3Re], href: "https://us.prairielearn.com/pl/course_instance/232999/assessments"),
   (date: d(11, 21), kind: "disc", n: 8, title: [], href: none,
     extras: (
       (label: [slides], href: "assets/discussions/discussion_week8.pdf"),
