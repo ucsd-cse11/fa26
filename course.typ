@@ -373,4 +373,8 @@
       (label: [code], href: "https://cseweb.ucsd.edu/classes/fa26/cse11-002/lec18.zip"),
     )
   ),
+  (date: d(12, 1),  kind: "lecture", n: 19, who: "Joe", title: [Classes, for the Record], href:none,
+    extras: (
+      (label: [notes], href: "assets/lecture-19-notes.pdf"),
+    )),
 )
