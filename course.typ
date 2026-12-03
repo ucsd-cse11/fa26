@@ -377,4 +377,6 @@
     extras: (
       (label: [notes], href: "assets/lecture-19-notes.pdf"),
     )),
+  (date: d(12, 2),  kind: "lecture", n: 19, who: "Ben", title: [Ask Me Anything], href:none,
+  ),
 )
