@@ -382,5 +382,6 @@
   (date: d(12, 3),  kind: "lecture", n: 20, who: "Joe", title: [Ask Me Anything], href:none,
     extras: (
       (label: [notes], href: "https://docs.google.com/presentation/d/1UFOuhK4kmb6DIxuo07QiDklXrLA1xiEo1237IoPRm8U/edit?usp=sharing"),
+      (label: [rmlive], href: "https://github.com/jpolitz/rmlive"),
     )),
 )
